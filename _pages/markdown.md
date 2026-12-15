@@ -5,6 +5,7 @@ author_profile: true
 redirect_from: 
   - /md/
   - /markdown.html
+published: false # template demo page, hidden so Google does not index it
 ---
 
 {% include toc %}

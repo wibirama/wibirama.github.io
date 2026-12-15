@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Project Partnership"
+description: "Industry and academic partners of Dr. Sunu Wibirama in eye-tracking-based customer experience research and other projects."
 permalink: /partners/
 author_profile: true
 redirect_from:

@@ -5,6 +5,7 @@ author_profile: true
 redirect_from: 
   - "/nmp/"
   - "/nmp.html"
+published: false # template demo page, hidden so Google does not index it
 ---
 
 This is a page not in the menu. You can use markdown in this page.

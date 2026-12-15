@@ -2,6 +2,7 @@
 title: "Archive Layout with Content"
 layout: archive
 permalink: /archive-layout-with-content/
+published: false # template demo page, hidden so Google does not index it
 ---
 
 A variety of common markup showing how the theme styles them.

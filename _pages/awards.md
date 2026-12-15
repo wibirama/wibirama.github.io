@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Awards and Grants"
+description: "Research grants and awards received by Dr. Sunu Wibirama for work on eye tracking, user experience and applied artificial intelligence."
 permalink: /awards/
 author_profile: true
 redirect_from:
