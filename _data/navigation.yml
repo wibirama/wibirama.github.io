@@ -55,14 +55,7 @@ main:
         url: /activities/
     
   - title: "Courses"
-    url: # 
-    children:
-      - title: "Kursus AI (Info)"
-        url: /kursus-ai/
-      - title: AI for Academia
-        url: https://www.sciencemindlab.id/aiapps
-      - title: AI for Coders
-        url: https://mooc.ugm.ac.id/course-bundle/paket-kecerdasan-buatan/
+    url: /course/
      
   # - title: "CV"
   #   url: /cv-json/
