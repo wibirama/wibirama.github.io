@@ -90,3 +90,27 @@
   display: none;
 }
 
+
+/* ==========================================================================
+   Top menu: keep every link visible on desktop and laptop screens
+   (the theme otherwise moves links that don't fit into the hamburger menu)
+   ========================================================================== */
+
+/* Use more of wide screens than the theme's 1280px limit */
+@media (min-width: 1280px) {
+  .masthead__inner-wrap { max-width: 1440px; }
+}
+
+@media (min-width: 1024px) {
+  /* Tighter spacing between links, same text size */
+  .greedy-nav .visible-links a { margin: 0 0.62rem; }
+  .masthead__menu-item--lg { padding-right: 1em; }
+}
+
+/* Small laptops and landscape tablets: site title on two lines, slightly smaller links */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .masthead__inner-wrap { max-width: none; }
+  .masthead__menu-item--lg { white-space: normal; }
+  .masthead__menu-item--lg a { width: 8.6em; line-height: 1.25; }
+  .greedy-nav .visible-links a { margin: 0 0.5rem; font-size: 16px; }
+}
