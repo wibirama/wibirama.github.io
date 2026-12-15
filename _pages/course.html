@@ -22,7 +22,8 @@ redirect_from:
 {% endcomment %}
 
 <style>
-  .kai { --kai-blue: #1f4e8c; --kai-teal: #138a8a; --kai-soft: #f4f7fb; --kai-line: #dfe6ef; }
+  .kai { --kai-blue: #1f4e8c; --kai-teal: #138a8a; --kai-soft: #f4f7fb; --kai-line: #dfe6ef; --kai-muted: #4a535d; --kai-badge: #5a6470; }
+  html[data-theme="dark"] .kai { --kai-soft: rgba(255,255,255,.07); --kai-line: #7a7a7a; --kai-muted: #e6e6e6; --kai-badge: #2b2b2b; }
   .kai section { margin: 0 0 2.6em; }
   .kai h2 { border-bottom: none; margin-top: 0; }
   .kai .kai-hero { background: linear-gradient(135deg, #1f4e8c 0%, #138a8a 100%); color: #fff; border-radius: 10px; padding: 1.8em 1.6em; }
@@ -50,17 +51,39 @@ redirect_from:
   .kai .kai-video { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 0; border-radius: 8px; overflow: hidden; background: #000; }
   .kai .kai-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
   .kai figure img { border-radius: 8px; border: 1px solid var(--kai-line); width: 100%; height: auto; }
-  .kai figcaption { font-family: inherit; font-size: .8em; color: #5a6470; margin-top: .4em; }
-  .kai .kai-media-label { display: inline-block; font-weight: 700; font-size: .9em; letter-spacing: .02em; text-transform: uppercase; color: #fff; background: #5a6470; border-radius: 4px; padding: .05em .5em; margin-right: .4em; }
+  .kai figcaption { font-family: inherit; font-size: .8em; line-height: 1.5; color: var(--kai-muted); margin-top: .5em; }
+  .kai .kai-media-label { display: inline-block; font-weight: 700; font-size: .9em; letter-spacing: .02em; text-transform: uppercase; color: #fff; background: var(--kai-badge); border-radius: 4px; padding: .05em .5em; margin-right: .4em; }
   .kai .kai-media-label.video { background: #c4302b; }
   .kai .kai-module { background: var(--kai-soft); border-radius: 8px; padding: .9em 1.1em; margin-bottom: .8em; }
   .kai .kai-module h4 { margin: 0 0 .3em; }
   .kai .kai-module p { margin: 0; font-size: .92em; }
   .kai table { font-size: .9em; }
-  .kai .kai-note { font-size: .85em; color: #5a6470; }
+  .kai .kai-note { font-size: .85em; color: var(--kai-muted); }
   .kai .kai-cta { background: var(--kai-soft); border-radius: 10px; padding: 1.5em; text-align: center; }
-  [data-theme="dark"] .kai .kai-card { background: transparent; }
-  [data-theme="dark"] .kai .kai-module, [data-theme="dark"] .kai .kai-stats li, [data-theme="dark"] .kai .kai-cta { background: rgba(255,255,255,.06); }
+  html[data-theme="dark"] .kai .kai-card { background: transparent; }
+  html[data-theme="dark"] .kai .kai-module h4, html[data-theme="dark"] .kai .kai-card h3 { color: #fff; }
+
+  /* Profile */
+  .kai .kai-profile { display: flex; gap: 1.5em; align-items: center; background: var(--kai-soft); border-radius: 10px; padding: 1.4em; }
+  .kai .kai-profile img { flex: 0 0 auto; width: 160px; height: 160px; border-radius: 50%; object-fit: cover; border: 4px solid #fff; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+  .kai .kai-profile h2 { margin-bottom: .3em; }
+  .kai .kai-profile p { margin: 0 0 .6em; }
+  .kai .kai-profile .kai-note { margin: 0; }
+
+  /* Small screens: larger, more comfortable text */
+  @media (max-width: 600px) {
+    .kai { font-size: 17px; line-height: 1.65; }
+    .kai .kai-hero { padding: 1.4em 1.1em; }
+    .kai .kai-hero h2 { font-size: 1.4em; }
+    .kai h3 { font-size: 1.15em; }
+    .kai .kai-module p, .kai table, .kai .kai-stats li { font-size: .95em; }
+    .kai figcaption, .kai .kai-note { font-size: .9em; }
+    .kai .kai-tag { font-size: .8em; }
+    .kai .kai-btn { display: block; margin: .5em 0; }
+    .kai table td, .kai table th { padding: .5em .4em; }
+    .kai .kai-profile { flex-direction: column; text-align: left; padding: 1.2em 1.1em; }
+    .kai .kai-profile img { width: 140px; height: 140px; align-self: center; }
+  }
 </style>
 
 <div class="kai">
@@ -102,6 +125,16 @@ redirect_from:
       </ul>
       <a class="kai-btn res" href="https://www.sciencemindlab.id/aiapps" target="_blank" rel="noopener">Daftar di Sciencemind</a>
     </div>
+  </div>
+</section>
+
+<!-- ============ PROFIL PENGAJAR ============ -->
+<section id="pengajar" class="kai-profile">
+  <img src="/images/kursus-ai/profil-sunu-wibirama.jpg" alt="Foto Sunu Wibirama" width="400" height="400" loading="lazy">
+  <div>
+    <h2>Tentang pengajar</h2>
+    <p>Sunu Wibirama adalah Profesor Intelligent User Experience Engineering di Departemen Teknik Elektro dan Teknologi Informasi, Universitas Gadjah Mada, sekaligus Vice Chair IEEE Indonesia Section. Lulusan doktor Tokai University, Jepang, ini memadukan eye tracking dan deep learning dalam risetnya, dengan 42 artikel jurnal, 104 makalah konferensi, h-index Scopus 20, dan 12 hak cipta. Ia telah membimbing 9 mahasiswa doktoral dan 47 mahasiswa magister. Di industri, ia melakukan studi customer experience berbasis eye tracking untuk lebih dari 60 merek nasional dan internasional, menjadi instruktur kursus AI berbasis Python untuk kementerian, serta Senior Scientific Advisor di Sciencemind Education Lab.</p>
+    <p class="kai-note">Profil lengkap: <a href="/">halaman utama</a> dan <a href="/files/CV_Sunu_Wibirama.pdf">CV (PDF)</a>.</p>
   </div>
 </section>
 
