@@ -38,15 +38,19 @@ redirect_from:
   .kai .kai-tag { display: inline-block; align-self: flex-start; font-size: .72em; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; padding: .2em .6em; border-radius: 4px; color: #fff; }
   .kai .kai-tag.dev { background: var(--kai-blue); }
   .kai .kai-tag.res { background: var(--kai-teal); }
-  .kai .kai-stats { display: flex; flex-wrap: wrap; gap: .6em; margin: .6em 0 1em; padding: 0; list-style: none; }
-  .kai .kai-stats li { background: var(--kai-soft); border-radius: 6px; padding: .35em .7em; font-size: .85em; }
-  .kai .kai-stats strong { font-size: 1.1em; }
+  .kai .kai-stats { display: grid; grid-template-columns: 1fr 1fr; gap: .7em; margin: auto 0 1.2em; padding: 1em 0 0; list-style: none; }
+  .kai .kai-stats li { display: flex; flex-direction: column; justify-content: center; min-height: 5.6em; margin: 0; padding: .7em .9em; background: var(--kai-soft); border-radius: 8px; line-height: 1.25; }
+  .kai .kai-stats .n { display: block; font-size: 1.45em; font-weight: 800; line-height: 1.15; }
+  .kai .kai-card.dev .kai-stats .n { color: var(--kai-blue); }
+  .kai .kai-card.res .kai-stats .n { color: var(--kai-teal); }
+  html[data-theme="dark"] .kai .kai-stats .n { color: #fff !important; }
+  .kai .kai-stats .l { display: block; font-size: .95em; margin-top: .2em; }
   .kai .kai-btn { display: inline-block; text-align: center; font-weight: 700; text-decoration: none !important; padding: .75em 1.3em; border-radius: 6px; color: #fff !important; margin: .3em .4em .3em 0; }
   .kai .kai-btn.dev { background: var(--kai-blue); }
   .kai .kai-btn.res { background: var(--kai-teal); }
   .kai .kai-btn.ghost { background: transparent; border: 2px solid #fff; }
   .kai .kai-btn:hover { opacity: .9; }
-  .kai .kai-card .kai-btn { margin-top: auto; }
+  .kai .kai-card .kai-btn { margin: 0; }
   .kai figure { margin: 0 0 1.4em; }
   .kai .kai-video { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 0; border-radius: 8px; overflow: hidden; background: #000; }
   .kai .kai-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
@@ -76,7 +80,7 @@ redirect_from:
     .kai .kai-hero { padding: 1.4em 1.1em; }
     .kai .kai-hero h2 { font-size: 1.4em; }
     .kai h3 { font-size: 1.15em; }
-    .kai .kai-module p, .kai table, .kai .kai-stats li { font-size: .95em; }
+    .kai .kai-module p, .kai table { font-size: .95em; }
     .kai figcaption, .kai .kai-note { font-size: .9em; }
     .kai .kai-tag { font-size: .8em; }
     .kai .kai-btn { display: block; margin: .5em 0; }
@@ -106,10 +110,10 @@ redirect_from:
       <h3>Modular Course: Kecerdasan Buatan</h3>
       <p>Untuk <strong>developer, programmer, dan mahasiswa teknik/informatika</strong> yang ingin memahami cara kerja AI dan machine learning, lalu mempraktikkannya dengan Python.</p>
       <ul class="kai-stats">
-        <li><strong>3</strong> kursus</li>
-        <li><strong>45</strong> jam</li>
-        <li><strong>114</strong> video</li>
-        <li><strong>8</strong> kuis</li>
+        <li><span class="n">3</span><span class="l">kursus</span></li>
+        <li><span class="n">45</span><span class="l">jam belajar</span></li>
+        <li><span class="n">114</span><span class="l">video</span></li>
+        <li><span class="n">8</span><span class="l">kuis</span></li>
       </ul>
       <a class="kai-btn dev" href="https://mooc.ugm.ac.id/course-bundle/paket-kecerdasan-buatan/" target="_blank" rel="noopener">Daftar di MOOC UGM</a>
     </div>
@@ -118,10 +122,10 @@ redirect_from:
       <h3>ChatGPT and AI for Research and Education</h3>
       <p>Untuk <strong>dosen, peneliti, dan mahasiswa S1 hingga S3</strong> yang ingin memakai ChatGPT dan aplikasi AI untuk membaca literatur, menemukan research gap, analisis statistik, dan menulis ilmiah.</p>
       <ul class="kai-stats">
-        <li><strong>30</strong> video (7,5 jam)</li>
-        <li><strong>+7</strong> jam rekaman QnA</li>
-        <li>Sertifikat <strong>19 JP</strong></li>
-        <li>Pemula &ndash; menengah</li>
+        <li><span class="n">30</span><span class="l">video materi</span></li>
+        <li><span class="n">+7 jam</span><span class="l">rekaman QnA</span></li>
+        <li><span class="n">19 JP</span><span class="l">e-sertifikat</span></li>
+        <li><span class="n">Pemula</span><span class="l">hingga menengah</span></li>
       </ul>
       <a class="kai-btn res" href="https://www.sciencemindlab.id/aiapps" target="_blank" rel="noopener">Daftar di Sciencemind</a>
     </div>
