@@ -57,6 +57,8 @@ main:
   - title: "Courses"
     url: # 
     children:
+      - title: "Kursus AI (Info)"
+        url: /kursus-ai/
       - title: AI for Academia
         url: https://www.sciencemindlab.id/aiapps
       - title: AI for Coders
