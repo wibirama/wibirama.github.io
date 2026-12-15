@@ -1,0 +1,43 @@
+name: Update Medium posts
+
+# Pulls new posts from https://medium.com/@sunu.wibirama into
+# _data/medium_posts.json, which the /blog/ page is built from.
+# Runs every 6 hours, and can be started by hand from the Actions tab
+# ("Update Medium posts" -> "Run workflow").
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: medium-posts
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch the Medium feed and merge new posts
+        run: python scripts/update_medium_posts.py
+
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- _data/medium_posts.json; then
+            echo "No new or changed Medium posts."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add _data/medium_posts.json
+          git commit -m "Update Medium posts on the blog page"
+          git push
