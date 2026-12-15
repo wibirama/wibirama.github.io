@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Regular Lectures"
+description: "Undergraduate and postgraduate courses taught by Dr. Sunu Wibirama at Universitas Gadjah Mada, including artificial intelligence, computer vision and user experience."
 permalink: /regular/
 author_profile: true
 redirect_from:

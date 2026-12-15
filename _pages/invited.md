@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Invited Lectures (2012-2024)"
+description: "Invited lectures given by Dr. Sunu Wibirama in Indonesia and abroad on eye tracking, user experience and artificial intelligence (2012-2024)."
 permalink: /invited/
 author_profile: true
 redirect_from:

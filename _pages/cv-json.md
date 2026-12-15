@@ -5,6 +5,7 @@ permalink: /cv-json/
 author_profile: false
 redirect_from:
   - /resume-json
+published: false # template demo page, hidden so Google does not index it
 ---
 
 {% include base_path %}

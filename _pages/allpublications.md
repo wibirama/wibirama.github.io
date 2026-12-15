@@ -1,10 +1,12 @@
 ---
 layout: archive
 title: "Selected Publications"
+description: "Selected publications by Dr. Sunu Wibirama on eye tracking, user experience and applied artificial intelligence in international journals and conferences."
 permalink: /allpublications/
 author_profile: true
 redirect_from:
   - /resume
+  - /publications/
 ---
 
 :pushpin: All listed publications are aimed to disseminate research and scholarly technical reports. Apart from any fair dealing for the purposes of research, education, or self-study, all publications may only be reproduced, stored or transmitted online, in any form or by any means, with the prior permission in writing of the author. If you would like to read the PDF file, please drop me an email to: `sunu{at}ugm.ac.id`. 

@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Research"
+description: "Research by Dr. Sunu Wibirama on eye tracking, gaze-based interaction, eye movement classification with deep learning, and visual attention for user experience."
 permalink: /research/
 author_profile: true
 redirect_from:

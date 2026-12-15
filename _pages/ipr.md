@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Intellectual Property Rights"
+description: "Intellectual property rights held by Dr. Sunu Wibirama for software based on AI, eye tracking sensors and virtual reality, granted by the Indonesian Ministry of Law and Human Rights."
 permalink: /ipr/
 author_profile: true
 redirect_from:

@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "Technical Activities"
+description: "Technical and community activities of Dr. Sunu Wibirama, including journal editorial boards and peer review for international journals."
 permalink: /activities/
 author_profile: true
 redirect_from:

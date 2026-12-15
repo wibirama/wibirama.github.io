@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://sunuwibirama.com/sitemap.xm
+
+Sitemap: https://sunuwibirama.com/sitemap.xml
